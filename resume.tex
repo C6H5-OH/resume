@@ -1,0 +1,131 @@
+\documentclass{resume}
+
+% ====== 中文字体配置（三选一）======
+% Overleaf 在线编译（默认）：
+\usepackage[UTF8, fontset=fandol]{ctex}
+% 本地编译（需要项目内 Adobe 字体文件）：
+% \usepackage{zh_CN-Adobefonts_external}
+% 系统已安装 Adobe 字体时：
+% \usepackage{zh_CN-Adobefonts_internal}
+% ====================================
+
+\usepackage{linespacing_fix}
+\usepackage{cite}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage[export]{adjustbox}
+\begin{document}
+\pagenumbering{gobble}
+
+%**********************************姓名********************************************
+\name{杨过}
+%**********************************联系信息****************************************
+\contactInfo{(+86) 13800138000}{yangguo@xiaolongnv.com}
+%**********************************其他信息****************************************
+\otherInfo{性别：男}{籍贯：终南山}{}{}
+%*********************************照片**********************************************
+% 照片需放到images文件夹下，命名为you.jpg；不需要照片则注释掉此行
+% \yourphoto{0.15}
+%**********************************正文**********************************************
+
+\section{求职意向}
+\datedline{期望职位：武学宗师 / 护院教头}{期望城市：襄阳}
+\datedline{期望薪资：面议}{工作性质：全职}
+
+\section{教育背景}
+
+\subsection{\textbf{古墓派}，武学，\textit{硕士} \hfill 1243.09 - 1245.06}
+%% ====== 添加学校/公司 logo 的方法 ======
+%% 将上面一行替换为下面这行，并修改 logo 图片路径即可：
+%% \subsection{\includegraphics[height=1.2em, valign=c]{images/gumu_logo.png}\hspace{0.5em}\textbf{古墓派}，武学，\textit{硕士} \hfill 1243.09 - 1245.06}
+%% 其中：
+%%   images/gumu_logo.png  →  logo 图片路径，放在 images/ 文件夹下
+%%   height=1.2em          →  logo 高度，与文字对齐，可调整（如 1em、1.5em）
+%%   \hspace{0.5em}        →  logo 与文字之间的间距，可调整
+%%   不需要 logo 则保持原样即可
+\begin{itemize}[parsep=0.5ex]
+  \item 师从小龙女，系统修习古墓派核心武学，掌握《玉女心经》全卷要义
+  \item 研究寒玉床辅助内功修炼机制，内力修为精进显著
+\end{itemize}
+
+\subsection{\textbf{全真教}，道家内功，\textit{本科} \hfill 1238.09 - 1243.06}
+%% 添加 logo：替换为 → \subsection{\includegraphics[height=1.2em, valign=c]{images/quanzhen_logo.png}\hspace{0.5em}\textbf{全真教}，道家内功，\textit{本科} \hfill 1238.09 - 1243.06}
+\begin{itemize}[parsep=0.5ex]
+  \item 修习全真教入门内功心法，奠定内功基础
+  \item 因门派理念不合，转投古墓派深造
+\end{itemize}
+
+\section{实习经历}
+
+\subsection{\textbf{桃花岛}，武学研修实习生 \hfill 1240.06 - 1240.09}
+%% 添加 logo：替换为 → \subsection{\includegraphics[height=1.2em, valign=c]{images/taohua_logo.png}\hspace{0.5em}\textbf{桃花岛}，武学研修实习生 \hfill 1240.06 - 1240.09}
+\begin{itemize}[parsep=0.5ex]
+  \item 师从黄蓉，研习打狗棒法招式要领与实战应用
+  \item 参与桃花岛武学典籍整理工作，协助校注《落英神剑掌》残卷
+  \item 实习期间独立完成弹指神通入门修炼，获黄药师"尚可"评价
+\end{itemize}
+
+\subsection{\textbf{独孤求败剑冢}，剑法研修 \hfill 1244.03 - 1244.08}
+%% 添加 logo：替换为 → \subsection{\includegraphics[height=1.2em, valign=c]{images/jianzhong_logo.png}\hspace{0.5em}\textbf{独孤求败剑冢}，剑法研修 \hfill 1244.03 - 1244.08}
+\begin{itemize}[parsep=0.5ex]
+  \item 深入研究独孤求败剑学四重境界理论（利剑、软剑、重剑、木剑）
+  \item 与神雕切磋对练，完成玄铁重剑实战适配，悟出"重剑无锋，大巧不工"之道
+\end{itemize}
+
+\section{项目经历}
+
+\subsection{\textbf{黯然销魂掌} \hfill 1245.01 - 1245.12}
+\textbf{项目描述}：
+基于对小龙女的深切思念与自身多派武学修为的融合，自主研发全新掌法体系。该掌法包含十七式，以情入武、以意驭劲，是武学史上首次将情感驱动与内力运使系统性结合的创新成果。
+
+\textbf{项目职责}：
+    \begin{itemize}[noitemsep, topsep=0.5pt]
+        \item 提炼东邪、西毒、北丐、中神通及全真教等多派武学精华，融会贯通形成掌法框架
+        \item 设计"拖泥带水""倒行逆施""行尸走肉"等核心招式，实现攻防一体的掌法闭环
+        \item 经与周伯通实战验证，掌法威力获"当世一流"评价
+    \end{itemize}
+
+\subsection{\textbf{玄铁重剑实战系统} \hfill 1244.03 - 1244.10}
+\textbf{项目描述}：
+基于独孤求败遗留的玄铁重剑与剑学理论，开发重剑实战武学系统。突破传统轻灵剑法范式，以力破巧，实现"无招胜有招"的实战目标。
+
+\textbf{项目职责}：
+    \begin{itemize}[noitemsep, topsep=0.5pt]
+        \item 梳理独孤求败剑冢遗存资料，提炼重剑阶段核心心法与发力要诀
+        \item 在神雕指导下完成瀑布逆流劈练、海潮中挥剑等高强度实战训练方案
+        \item 单臂持重剑击退金轮法王等高手，验证重剑体系在高端对战中的有效性
+    \end{itemize}
+
+\section{科研经历}
+
+\textbf{研究课题}：武学融合与情感驱动型内力运使机制研究
+
+\textbf{研究成果}：
+    \begin{itemize}[parsep=0.5ex]
+      \item 自创掌法"黯然销魂掌"，被收录于《武学新论》年度十大创新武学
+      \item 发表论文《论重剑无锋——独孤求败剑学四重境界的实证分析》，载《武学研究》1246年第2期
+      \item 获"西狂"称号，入选当世五绝
+    \end{itemize}
+
+\section{专业技能}
+
+\begin{itemize}[parsep=0.5ex]
+  \item \textbf{内功心法}：九阴真经（精通）、玉女心经（精通）、全真内功（熟练）
+  \item \textbf{拳掌功夫}：黯然销魂掌（精通）、弹指神通（熟练）、蛤蟆功（了解）
+  \item \textbf{剑法}：玄铁重剑法（精通）、玉女剑法（精通）、全真剑法（熟练）
+  \item \textbf{其他}：打狗棒法（熟练）、轻功（精通，可踏雪无痕）、与神雕协同作战（精通）
+\end{itemize}
+
+\section{技能证书}
+
+\certificate{\textbf{武林盟}认证：五绝级武师}{西狂}{1247.01}
+\certificate{九阴真经研修证书}{全卷通关}{1245.06}
+\certificate{全真教内功心法结业证书}{}{1241.06}
+
+\section{获奖经历}
+
+\award{华山论剑·五绝称号}{武林盟}{1247.01}
+\award{古墓派年度最佳弟子}{古墓派}{1244.12}
+\award{打狗棒法研修优秀学员}{丐帮}{1240.09}
+
+\end{document}
